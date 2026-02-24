@@ -109,5 +109,3 @@ Le programme permet de :
 - appliquer les règles de pose et de blocage  
 - gérer l’alternance des joueurs  
 - détecter la fin de partie et déterminer le vainqueur  
-
-Il constitue une implémentation complète et fidèle du jeu **Snort**.
